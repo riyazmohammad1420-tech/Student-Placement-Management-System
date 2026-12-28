@@ -1,0 +1,10 @@
+# VS Code workspace settings
+.vscode/
+
+# Root dependencies
+node_modules/
+
+# Environment files
+.env
+.env.*
+!.env.example
