@@ -1,5 +1,8 @@
-
 # Student Placement Management System
+
+🌐 **Live Demo:** [View Live Application](https://student-placement-management-system-azure.vercel.app/)
+
+💻 **GitHub Repository:** [Student Placement Management System](https://github.com/riyazmohammad1420-tech/Student-Placement-Management-System)
 
 A full-stack MERN application designed to simplify and automate campus placement activities by connecting students and placement administrators through a centralized platform.
 
@@ -59,10 +62,12 @@ Administrators can manage students, job postings, applications, resumes, notific
 - JSON Web Token (JWT)
 - bcryptjs
 
-### Tools
+### Tools and Deployment
 - Visual Studio Code
 - Thunder Client
 - Git and GitHub
+- Vercel (Frontend Hosting)
+- Render (Backend Hosting)
 
 ## 📂 Project Structure
 
@@ -103,7 +108,7 @@ Student Placement System/
 ### 1. Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/riyazmohammad1420-tech/Student-Placement-Management-System.git
 cd "Student Placement System"
 ```
 
@@ -185,17 +190,30 @@ The application uses MongoDB Atlas for cloud database storage.
 
 Mongoose is used to define schemas and interact with MongoDB.
 
+## ☁️ Deployment
+
+The application is deployed using:
+
+- **Frontend:** Vercel
+- **Backend:** Render
+- **Database:** MongoDB Atlas
+
+Access the deployed application here:
+
+🌐 [Student Placement Management System – Live Demo](https://student-placement-management-system-azure.vercel.app/)
+
 ## 🔮 Future Enhancements
 
 - AI-powered job recommendations
 - Intelligent student-job matching
 - Email notifications
 - Cloud-based resume storage
-- Deployment with a production database and hosting environment
 - Additional placement analytics
 
 ## 👨‍💻 Developed By
 
-Student Placement Management System
+**Riyaz Mohammad**
 
-Academic Project | MERN Stack
+B.Tech CSE | MERN Stack Developer
+
+[GitHub Profile](https://github.com/riyazmohammad1420-tech)
